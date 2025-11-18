@@ -21,7 +21,7 @@ It achieves this by:
 To install the application, run the following command:
 
 ```bash
-go install github.com/highercomve/waybar-music
+go install github.com/highercomve/waybar-music@latest
 ```
 
 ## Command-line Arguments
